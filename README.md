@@ -1,17 +1,70 @@
 # learning-web-development
-My software development learning project.
 
-## Goals
+このリポジトリは、ソフトウェア開発未経験者がAIを活用しながら
+Web開発を学ぶための学習記録・実験用リポジトリです。
 
-- Learn Git and GitHub
-  - GitHub Repository
-  - SSH Authentication
-  - Git Clone
+## 目的
+
+- AIを利用してソフトウェア開発の学習を加速する
+- GitHub / VS Code / Azure などの実務ツールに慣れる
+- 学習内容を記録し、あとから振り返りできる状態にする
+- 将来のプロダクト企画につながる実験を行う
+
+## 最終目標
+
+- ファンクラブ向け会員制Webサイト
+  - 会員登録・ログイン
+  - 会員限定コンテンツ
+  - サブスクリプション管理
+- AIによるプロジェクト計画アシスタント
+  - タスク分解
+  - 見積もり支援
+  - 進捗管理
+  - 開発アイデアの提案
+
+## 使用予定技術
+
+- バージョン管理 / CI
+  - GitHub
+  - GitHub Actions
+- 開発環境
   - VS Code
-  - Git Commit
-  - Git Push
-- Learn Python
-- Learn TypeScript
-- Learn React
-- Learn Azure
-- Build an AI Project Planning Assistant
+  - GitHub Copilot
+- クラウド / インフラ
+  - Azure
+- 言語 / フレームワーク
+  - TypeScript
+  - React
+- データベース
+  - PostgreSQL
+
+## 今後の学習項目
+
+- ✅ Git / GitHub 基本操作
+- ✅ VS Code の基本操作
+- ☐ TypeScript の基礎
+- ☐ React の基本
+- ☐ PostgreSQL の基本
+- ☐ Azure へのデプロイ
+- ☐ GitHub Actions で CI を組む
+- ☐ AIアシスタントのPoC作成
+
+## リポジトリ構成案
+
+- `docs/` : 学習メモ、調査結果
+- `projects/` : 実験プロジェクトのコード
+- `notes/` : 進捗や振り返り
+- `README.md` : このリポジトリの全体像
+
+## 使い方
+
+1. このリポジトリは学習記録と実験用です
+2. 小さな機能を試しながら進める
+3. 失敗や試行錯誤も記録する
+4. AI支援ツールを活用して学習を進める
+
+## 参考
+
+- AIアシスタントでの開発支援
+- GitHub の使い方
+- Azure のクラウドデプロイ
